@@ -33,10 +33,6 @@
   <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> 
 </p>
 
-<p>
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=brickbot15996&show_icons=true&locale=en&layout=compact" alt="brickbot15996" />
-</p>
-
-<p>
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=brickbot15996&show_icons=true&locale=en" alt="brickbot15996" />
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=BrickBot15996&is_org=true&show_icons=true&locale=en&layout=compact" alt="Top Languages" />
 </p>
