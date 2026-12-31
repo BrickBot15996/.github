@@ -1,34 +1,36 @@
-<h3 align="center">FTC Team 15996 BrickBot</h3>
+<img src="/profile/art/wall.svg" width="100%" alt="BrickBot, FTC Team #15996 from Focșani, Romania. A brick wall goes up one course per season, from 2016 to 2027, until it spells BRICKBOT. We build our future Brick by Brick!">
 
-<h3 align="left">Socials:</h3>
-<p align="left">
-<a href="mailto:brickbot@liceulunirea.ro" target="blank"><img align="center" src="https://www.vectorlogo.zone/logos/gmail/gmail-icon.svg" alt="brickbotcnu" height="30" width="40" /></a>
-<a href="https://instagram.com/brickbotcnu" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="brickbotcnu" height="30" width="40" /></a>
-<a href="https://fb.com/brickbotcnu" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="brickbotcnu" height="30" width="40" /></a>
-<a href="https://www.tiktok.com/@brickbotcnu" target="blank"><img align="center" src="https://www.vectorlogo.zone/logos/tiktok/tiktok-icon.svg" alt="brickbotcnu" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/company/brickbot" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="brickbot" height="30" width="40" /></a>
-<a href="https://www.youtube.com/channel/UCRpA5UNXSZDl2GmPt_E91ew" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="brickbotcnu" height="30" width="40" /></a>
-</p>
+We're the robotics team of "Unirea" National College in Focșani, and the first FIRST Tech Challenge team in Vrancea county. Every season we design, build and program a new robot. We also write the software that runs the team.
 
-<h3 align="left">Technologies and Software:</h3>
-<p align="left"> 
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> 
-  <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> 
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> 
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> 
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> 
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> 
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> 
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> 
-  <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> 
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> 
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> 
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> 
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> 
-  <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> 
-  <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> 
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> 
-  <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> 
-  <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> 
-  <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> 
-</p>
+## What we build
+
+<a href="https://github.com/BrickBot15996/brick-web"><img src="/profile/art/brick-web.svg" width="100%" alt="brick-web: five apps that run a robotics team. CMS and Stock stand on Accounts. Accounts, Website and Links stand on one database."></a>
+
+**[brick-web](https://github.com/BrickBot15996/brick-web)** holds our website, links page, CMS, parts inventory and accounts in one monorepo. Members use one login, and the database decides what each of them can do. [Try the demos](https://apps.brickbot.ro) or [visit the website](https://brickbot.ro/en/).<br>
+<sub>TypeScript, Astro, React, Supabase, Cloudflare</sub>
+
+<a href="https://github.com/BrickBot15996/quickstart"><img src="/profile/art/quickstart.svg" width="100%" alt="Quickstart: snap commands together and the robot runs them. A line of code at a time becomes bricks: drive and spinUp run together, then shoot, then goBack and intake together."></a>
+
+**[Quickstart](https://github.com/BrickBot15996/quickstart)** is the framework our robot code starts from. You write subsystems, gamepad bindings and commands. It sets up the hardware, runs the loop and skips hardware writes that wouldn't change anything. You can also record a TeleOp and replay it as an autonomous. It works from both Java and Kotlin.<br>
+<sub>Kotlin, Java, FTC SDK</sub>
+
+<a href="https://github.com/BrickBot15996/brickbot-docs/tree/remake"><img src="/profile/art/brickdocs.svg" width="100%" alt="BrickDocs: the building manual for a robotics team, in four steps. Build a robot, program it, write the portfolio, talk to judges."></a>
+
+**[BrickDocs](https://github.com/BrickBot15996/brickbot-docs/tree/remake)** is where we write down what we know, so new members and other teams can learn it. We're rebuilding it with interactive lessons. [See it in progress](https://dev.docs.brickbot.ro/en).<br>
+<sub>TypeScript, Astro, MDX</sub>
+
+## Last season
+
+<img src="/profile/art/season.svg" width="100%" alt="DECODE, our 2025-26 season, as a staircase our robot climbs. East League: Think Award, 2nd place. Nationals: division winners, then finalists. Houston: division finalists with a 9-1 record, and Design Award, 2nd place. Top 10: 9th of 8,368 teams worldwide by OPR.">
+
+DECODE took us to the World Championship in Houston, our first as a team. OPR estimates how many points a team adds to its alliance's score, and [ours was the 9th highest in the world](https://ftcscout.org/teams/15996?season=2025). [More about the season](https://brickbot.ro/en/seasons/decode/).
+
+## Beyond the robot
+
+<a href="https://brickbot.ro/en/projects/"><img src="/profile/art/outreach.svg" width="100%" alt="Focșani Tech Challenge: 3 editions, 50+ teams. BrickBot Caravan: 50+ school visits. FIRST Step Into STEAM: 6 rural schools."></a>
+
+We host [Focșani Tech Challenge](https://brickbot.ro/en/projects/focsani-tech-challenge/), a league meet for teams from our area. We take our robot to schools in town with [BrickBot Caravan](https://brickbot.ro/en/projects/brickbot-caravan/), and [FIRST Step Into STEAM](https://brickbot.ro/en/projects/first-step-into-steam/) brings students from rural schools to ours for workshops.
+
+## Find us
+
+[Website](https://brickbot.ro/en/) · [Instagram](https://instagram.com/brickbotcnu) · [YouTube](https://youtube.com/channel/UCRpA5UNXSZDl2GmPt_E91ew) · [TikTok](https://tiktok.com/@brickbotcnu) · [Facebook](https://facebook.com/brickbotcnu) · [LinkedIn](https://linkedin.com/company/brickbot) · [contact@brickbot.ro](mailto:contact@brickbot.ro) · [Support us](https://brickbot.ro/en/partners/)
