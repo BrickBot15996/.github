@@ -1,4 +1,4 @@
-<img src="/profile/art/hero.svg" width="100%" alt="Lightning strikes the BrickBot wordmark and lights up our team cheering at the 2026 Romania Championship. We build our future Brick by Brick! FTC Team #15996 from Focșani, Romania.">
+<img src="/profile/art/hero.svg" width="100%" alt="BrickBot: our team cheering at the 2026 Romania Championship. We build our future Brick by Brick! FTC Team #15996 from Focșani, Romania.">
 
 We're the robotics team of "Unirea" National College in Focșani, and the first FIRST Tech Challenge team in Vrancea county. Every season we design, build and program a new robot. We also write the software that runs the team.
 
@@ -27,9 +27,9 @@ DECODE took us to the World Championship in Houston, our first as a team. OPR es
 
 ## Beyond the robot
 
-<a href="https://brickbot.ro/en/projects/"><img src="/profile/art/outreach.svg" width="100%" alt="Focșani Tech Challenge: 3 editions, 50+ teams. BrickBot Caravan: 50+ school visits. FIRST Step Into STEAM: 100+ students from rural schools."></a>
+<a href="https://brickbot.ro/en/projects/"><img src="/profile/art/outreach.svg" width="100%" alt="Focșani Tech Challenge: 3 editions, 50+ teams, pictured with the President of Romania, Nicușor Dan. BrickBot Caravan: 50+ school visits. FIRST Step Into STEAM: 100+ students from rural schools."></a>
 
-We host [Focșani Tech Challenge](https://brickbot.ro/en/projects/focsani-tech-challenge/), a league meet for teams from our area. We take our robot to schools in town with [BrickBot Caravan](https://brickbot.ro/en/projects/brickbot-caravan/), and [FIRST Step Into STEAM](https://brickbot.ro/en/projects/first-step-into-steam/) brings students from rural schools to ours for workshops.
+We host [Focșani Tech Challenge](https://brickbot.ro/en/projects/focsani-tech-challenge/), a league meet for teams from our area. In 2026 the President of Romania, Nicușor Dan, came to watch. We take our robot to schools in town with [BrickBot Caravan](https://brickbot.ro/en/projects/brickbot-caravan/), and [FIRST Step Into STEAM](https://brickbot.ro/en/projects/first-step-into-steam/) brings students from rural schools to ours for workshops.
 
 ## Find us
 

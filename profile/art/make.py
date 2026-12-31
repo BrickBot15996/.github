@@ -4,8 +4,6 @@ GitHub shows SVGs as images: no scripts, no web fonts. So text becomes outlines,
 The look follows brick-web's apps/website/DESIGN.md. src/ comes from the website, apps.brickbot.ro and BrickDocs.
 """
 import base64
-import math
-import random
 import re
 import xml.etree.ElementTree as ET
 from functools import cache
@@ -17,7 +15,7 @@ from fontTools.ttLib import TTFont
 
 HERE = Path(__file__).parent
 W = 1200
-YELLOW, SPARK, BURGUNDY, BOARD, INK, INK2, INK3 = '#FFEC17', '#FFFBD6', '#4C0414', '#121210', '#F4F1E8', '#BDB9AD', '#8E8B81'
+YELLOW, BURGUNDY, BOARD, INK, INK2, INK3 = '#FFEC17', '#4C0414', '#121210', '#F4F1E8', '#BDB9AD', '#8E8B81'
 EASE = 'cubic-bezier(.16,1,.3,1)'
 
 
@@ -69,39 +67,13 @@ def save(name, h, body, css=''):
     print(f'{name}.svg {len(svg) // 1024} KB')
 
 
-# --- Hero: lightning strikes the wordmark and lights up the crowd. It strikes once, then rests ----------------
-def bolt(start, end, seed):
-    """The website's Bolt.astro: midpoint displacement, with branches."""
-    rnd = random.Random(seed).random
-
-    def jag(a, b, sway):
-        if math.dist(a, b) < 12:
-            return [a, b]
-        m = (a[0] + b[0]) / 2 + (rnd() - .5) * sway, (a[1] + b[1]) / 2 + (rnd() - .5) * sway * .35
-        return jag(a, m, sway * .54)[:-1] + jag(m, b, sway * .54)
-    d = lambda pts: 'M' + 'L'.join(f'{x:.1f} {y:.1f}' for x, y in pts)
-    main = jag(start, end, 90)
-    forks = []
-    for i, at in enumerate((.2, .4, .56, .74)):
-        x, y = main[int(len(main) * at)]
-        size = 46 + rnd() * 60
-        forks.append(jag((x, y), (x + (1 if i % 2 else -1) * size * .75, y + size), size * .5))
-    return d(main), ''.join(map(d, forks))
-
-
+# --- Hero: our team at the national championship, with the website's field tape ------------------------------
 def hero():
-    h, hit = 600, .95  # hit: when the lightning lands, in seconds
-    k, x, y = .47, 58, 236  # the wordmark
-    main, forks = bolt((430, -12), (x + 426 * k, y + 4), 6)
-    line = lambda cls, d, color, w, more='': f'<path class="{cls}" pathLength="1" d="{d}" fill="none" stroke="{color}" stroke-width="{w}" stroke-linejoin="round" stroke-linecap="round" {more}/>'
+    h, k, x, y = 600, .47, 58, 236  # k, x, y: the wordmark
     body = (f'<defs><g id="word">{shapes("wordmark")}</g><g id="logo">{shapes("logo")}</g>'
             f'<linearGradient id="side"><stop stop-opacity=".93"/><stop offset=".4" stop-opacity=".74"/><stop offset=".68" stop-opacity="0"/></linearGradient>'
-            f'<filter id="blur" filterUnits="userSpaceOnUse" x="150" y="-60" width="420" height="420"><feGaussianBlur stdDeviation="9"/></filter></defs>'
-            + picture('crowd', 0, -170, W, 802) + f'<rect width="{W}" height="{h}" fill="url(#side)"/>'
-            f'<rect class="dark" width="{W}" height="{h}" opacity="0"/>'
-            f'<g class="glow" filter="url(#blur)" opacity=".3">{line("m", main, YELLOW, 12)}</g>'
-            + line('f', forks, YELLOW, 1.6, 'opacity=".7"') + line('m', main, YELLOW, 4) + line('m', main, SPARK, 1.6)
-            + f'<g transform="translate({x} {y}) scale({k})"><use href="#word" fill="{INK}" opacity=".16"/><use class="lit" href="#word" fill="{YELLOW}"/></g>')
+            '</defs>' + picture('crowd', 0, -170, W, 802) + f'<rect width="{W}" height="{h}" fill="url(#side)"/>'
+            f'<use class="word" href="#word" transform="translate({x} {y}) scale({k})" fill="{YELLOW}"/>')
     body += f'<g class="say">{text("We build our future", x, 400, 40, INK)}{text("Brick by Brick!", x, 448, 40, YELLOW)}</g>'
 
     def tape(cls, y, tilt, fill, ink, items, secs, back):
@@ -124,14 +96,10 @@ def hero():
         return (f'<g transform="translate(600 {y}) rotate({tilt})"><rect x="-660" y="-26" width="1320" height="52" fill="{fill}"/>'
                 f'<g transform="translate(-660 9)"><g class="{cls}">{strip}</g></g></g>')
     css = ''
-    body += '<g class="tapes">' + tape('tb', 532, 2.6, BURGUNDY, YELLOW, ['BRICKBOT', '#15996'] * 3, 50, True)
-    body += tape('tf', 556, -1.2, YELLOW, '#000', ['Top 10 in the world', 'FIRST Tech Challenge team', 'Focșani, Romania', '11 seasons'], 60, False) + '</g>'
-    css += (f'.m,.f{{stroke-dasharray:1;animation:strike .3s {hit - .3:.2f}s cubic-bezier(.5,0,.9,.6) both}}.f{{animation-delay:{hit - .16:.2f}s}}@keyframes strike{{from{{stroke-dashoffset:1}}to{{stroke-dashoffset:0}}}}'
-            f'.glow{{animation:glow 1.6s {hit - .02:.2f}s {EASE} backwards}}@keyframes glow{{from{{opacity:1}}}}'
-            f'.dark{{animation:dark 1.3s {hit:.2f}s {EASE} backwards}}@keyframes dark{{from{{opacity:.86}}}}'
-            f'.lit{{animation:lit .5s {hit:.2f}s {EASE} backwards}}@keyframes lit{{from{{opacity:0}}}}'
-            f'.say{{animation:rise .8s {hit + .25:.2f}s {EASE} backwards}}.tapes{{animation:rise 1s {hit + .4:.2f}s {EASE} backwards}}'
-            '@keyframes rise{from{opacity:0;transform:translateY(24px)}}')
+    body += '<g class="tapes">' + tape('tb', 542, 3.9, BURGUNDY, YELLOW, ['BRICKBOT', '#15996'] * 3, 50, True)
+    body += tape('tf', 542, -1.2, YELLOW, '#000', ['Top 10 in the world', 'FIRST Tech Challenge team', 'Focșani, Romania', '11 seasons'], 60, False) + '</g>'
+    css += (f'.word{{animation:show .8s {EASE} backwards}}.say{{animation:rise .8s .15s {EASE} backwards}}.tapes{{animation:rise 1s .3s {EASE} backwards}}'
+            '@keyframes show{from{opacity:0}}@keyframes rise{from{opacity:0;transform:translateY(24px)}}')
     save('hero', h, body, css)
 
 
